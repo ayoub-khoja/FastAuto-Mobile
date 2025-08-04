@@ -1,0 +1,19 @@
+{
+  "title": "Account Settings",
+  "profileImage": "Change profile picture",
+  "savePhoto": "Save photo",
+  "saving": "Saving...",
+  "menu": {
+    "account": "My account",
+    "accountSub": "User profile",
+    "company": "Company",
+    "companySub": "Company details",
+    "services": "Services",
+    "servicesSub": "Services & specialties",
+    "availability": "Availability",
+    "availabilitySub": "Working hours",
+    "password": "Password",
+    "passwordSub": "Change password",
+    "logout": "Sign out"
+  }
+}

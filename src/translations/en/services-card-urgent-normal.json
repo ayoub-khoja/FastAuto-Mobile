@@ -1,0 +1,27 @@
+{
+  "urgent": {
+    "assistance_en_cas_d_accident6": "Accident Assistance",
+    "depannage_sur_place1": "On-site Repair",
+    "ouverture_de_porte4": "Door Opening",
+    "recharge_batterie3": "Battery Charging",
+    "remorquage_de_vehicule2": "Vehicle Towing",
+    "reparation_de_crevaison5": "Flat Tire Repair"
+  },
+  "normal": {
+    "centre_de_service_vehicule15": "Vehicle Service Center",
+    "changement_de_pneu13": "Tire Change",
+    "diagnostic_electronique12": "Electronic Diagnostics",
+    "emballage_de_siege_de_voiture19": "Car Seat Covering",
+    "lavage_automobile11": "Car Wash",
+    "location_des_voitures20": "Car Rental",
+    "maintenance_periodique21": "Periodic Maintenance",
+    "peinture_automobile16": "Car Painting",
+    "reparation_batterie9": "Battery Repair",
+    "reparation_carrosserie10": "Body Repair",
+    "reparation_de_pare_brise18": "Windshield Repair",
+    "service_mecanique7": "Mechanical Service",
+    "vidange8": "Oil Change",
+    "visite_technique14": "Technical Inspection",
+    "eclairage_auto17": "Car Lighting"
+  }
+}

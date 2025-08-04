@@ -1,0 +1,9 @@
+{
+  "title": "Enter the code",
+  "subtitle": "We have sent you a verification code\nto {{phoneNumber}}",
+  "invalidCode": "Please enter a valid 4-digit code.",
+  "invalidVerification": "Incorrect verification code.",
+  "apiError": "An error occurred.",
+  "buttonDefault": "Continue",
+  "buttonLoading": "Verifying..."
+}

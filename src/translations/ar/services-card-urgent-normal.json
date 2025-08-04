@@ -1,0 +1,27 @@
+{
+  "urgent": {
+    "assistance_en_cas_d_accident6": "المساعدة في حالة الحادث",
+    "depannage_sur_place1": "الإصلاح في الموقع",
+    "ouverture_de_porte4": "فتح الباب",
+    "recharge_batterie3": "شحن البطارية",
+    "remorquage_de_vehicule2": "سحب السيارة",
+    "reparation_de_crevaison5": "إصلاح الإطار المثقوب"
+  },
+  "normal": {
+    "centre_de_service_vehicule15": "مركز خدمة المركبات",
+    "changement_de_pneu13": "تغيير الإطار",
+    "diagnostic_electronique12": "التشخيص الإلكتروني",
+    "emballage_de_siege_de_voiture19": "تغطية مقاعد السيارة",
+    "lavage_automobile11": "غسيل السيارات",
+    "location_des_voitures20": "تأجير السيارات",
+    "maintenance_periodique21": "الصيانة الدورية",
+    "peinture_automobile16": "دهان السيارة",
+    "reparation_batterie9": "إصلاح البطارية",
+    "reparation_carrosserie10": "إصلاح الهيكل",
+    "reparation_de_pare_brise18": "إصلاح الزجاج الأمامي",
+    "service_mecanique7": "الخدمة الميكانيكية",
+    "vidange8": "تغيير الزيت",
+    "visite_technique14": "الفحص الفني",
+    "eclairage_auto17": "إضاءة السيارة"
+  }
+}

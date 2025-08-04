@@ -1,0 +1,12 @@
+{
+  "chooseLocation": "Choose a location to see where services are available",
+  "selectDistance": "Select the distance",
+  "km": "km",
+  "showResults": "Show results",
+  "useCurrentLocation": "Use my current location",
+  "searchByCity": "Search by city",
+  "search": "Search",
+  "noProfessionalsFound": "No professionals found",
+  "list": "List",
+  "map": "Map"
+}

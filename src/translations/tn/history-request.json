@@ -1,0 +1,11 @@
+{
+  "errorRemovingRequestId": "فشل حذف رقم الطلب.",
+  "noRequests": "ماكاش طلبات متاحة.",
+  "confirmDelete": "أكّد الحذف",
+  "confirmDeleteMessage": "متأكد تحب تمحي الطلب هذا ؟",
+  "delete": "امحي",
+  "cancel": "إلغي",
+  "deleteError": "فشل حذف الطلب.",
+  "bio": "السيرة",
+  "noBioAvailable": "ماكاش سيرة متاحة"
+}

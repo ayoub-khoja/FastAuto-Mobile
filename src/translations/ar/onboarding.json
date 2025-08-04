@@ -1,0 +1,13 @@
+ {
+  "title": "ثق في فاست أوتو!",
+  "phoneLabel": "رقم الهاتف",
+  "passwordLabel": "كلمة المرور",
+  "passwordPlaceholder": "***",
+  "continueButton": "متابعة",
+  "noAccountText": "ليس لديك حساب؟",
+  "signUpButton": "تسجيل",
+  "emailError": "البريد الإلكتروني مطلوب",
+  "invalidEmail": "صيغة البريد الإلكتروني غير صحيحة",
+  "passwordError": "كلمة المرور مطلوبة",
+  "passwordMinLength": "يجب أن تكون كلمة المرور 6 أحرف على الأقل"
+}

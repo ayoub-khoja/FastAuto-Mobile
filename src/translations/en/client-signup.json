@@ -1,0 +1,23 @@
+{
+  "welcomeMessage": "Welcome to Fast Auto!",
+  "introMessage": "Let's get to know each other",
+  "firstNameLabel": "Last Name",
+  "firstNamePlaceholder": "Enter your Last Name",
+  "lastNameLabel": "First Name",
+  "lastNamePlaceholder": "Enter your First Name",
+  "buttonLabel": "Continue",
+  "welcome": "Welcome to Fast-auto",
+  "find_tow_truck_and_professionals": "Find a Tow Truck! Find professionals for your automotive emergencies",
+  "continue_free": "Continue for free",
+  "sub_title": "Receive all the breakdown requests without limit",
+  "plan_pro": "With the pro plan",
+  "unlimited_requests": "Unlimited requests",
+  "intelligent_distribution": "Smart distribution according to your services",
+  "more_visibility": "More visibility with clients",
+  "starting_from": "Starting from",
+  "price": "14.99 TND",
+  "subscribe": "Subscribe",
+  "go_pro": "Go Pro!",
+  "chooseCity": "Choose a city",
+  "search": "Search for a municipality..."
+}

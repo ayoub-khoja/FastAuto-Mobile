@@ -1,0 +1,15 @@
+{
+  "title": "Company settings",
+  "changePhoto": "Change profile picture",
+  "savePhoto": "Save photo",
+  "saving": "Saving...",
+  "fields": {
+    "company": "Company name",
+    "profession": "Profession",
+    "location": "Location",
+    "bio": "Bio",
+    "video": "Video presentation",
+    "whatsapp": "WhatsApp link",
+    "messenger": "Messenger link"
+  }
+}

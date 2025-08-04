@@ -1,0 +1,23 @@
+{
+  "noProfileData": "No profile data available",
+  "careerNotAvailable": "Career not available",
+  "about": "About",
+  "services": "Services",
+  "reviews": "Reviews",
+  "call": "Call",
+  "whatsapp": "WhatsApp",
+  "messenger": "Messenger",
+  "location": "Location",
+  "company": "Company",
+  "noContentAvailable": "No content available",
+  "cityUnknown": "City Unknown",
+  "countryUnknown": "Country Unknown",
+  "viewDetails": "View Details",
+  "cancel": "Cancel",
+  "serviceRequestCount": "Number of Service Requests",
+  "technician": "Car Technician",
+  "phoneNumberNotAvailable": "Phone number not available",
+  "serviceMode": "Service Mode",
+  "carDetails": "Car Details",
+  "myRequests": "My Requests"
+}

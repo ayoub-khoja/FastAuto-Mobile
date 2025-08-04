@@ -1,0 +1,12 @@
+{
+  "details": "تفاصيل الطلب",
+  "noData": "ماكاش معطيات متاحة",
+  "error": "غلط وقت تحميل تفاصيل الطلب.",
+  "voiceNotes": "ملاحظات صوتية",
+  "photos": "تصاوير",
+  "demand": "الطلب",
+  "requestedServices": "السيرفيسات المطلوبة",
+  "noDescription": "ماكاش وصف متاح",
+  "noRequestText": "ماكاش نص طلب متاح",
+  "missingRequestId": "رقم الطلب ناقص"
+}

@@ -1,0 +1,19 @@
+{
+  "title": "المواقع",
+  "newLocation": "موقع جديد",
+  "editLocation": "تعديل الموقع",
+  "chooseCity": "اختر مدينة",
+  "phone": "رقم الهاتف",
+  "mainAddress": "العنوان الرئيسي",
+  "secondaryAddress": "عنوان فرعي",
+  "cancel": "إلغاء",
+  "add": "إضافة",
+  "edit": "تعديل",
+  "setPrimary": "تعيين كعنوان رئيسي",
+  "loading": "جارٍ التحميل...",
+  "error": "خطأ في التحميل",
+  "invalidPhone": "رقم الهاتف غير صالح",
+  "noPhone": "لا يوجد رقم هاتف"
+
+
+}

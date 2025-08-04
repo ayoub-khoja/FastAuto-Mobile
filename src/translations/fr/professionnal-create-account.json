@@ -1,0 +1,52 @@
+{
+  "welcome.message": "Bienvenue sur\nFast-auto",
+  "find.tow.truck": "Trouvez un Dépanneur ! Trouvez des\nprofessionnels pour vos urgences automobiles",
+  "are.you.client.or.repairer": "Êtes-vous un client ou un réparateur ?",
+
+  "stepOneForm.lastName": "Nom",
+  "stepOneForm.firstName": "Prénom",
+  "stepOneForm.phoneNumber": "Numéro de téléphone",
+  "stepOneForm.address": "Adresse de votre Société",
+  "stepOneForm.company": "Nom de votre société",
+
+  "stepOneForm.placeholder.lastName": "Votre nom",
+  "stepOneForm.placeholder.firstName": "Votre prénom",
+  "stepOneForm.placeholder.phoneNumber": "Votre numéro de téléphone",
+  "stepOneForm.placeholder.address": "Adresse de société",
+  "stepOneForm.placeholder.company": "Nom société",
+
+  "professionQuestion": "Quelle est votre profession ?",
+  "stepOneForm.placeholder.specialty": "Ajoutez une spécialité qui reflète vos compétences",
+  "stepOneForm.placeholder.skills": "compétences professionnelles",
+
+  "resendCode": "Renvoyer le code",
+  "step1": "Saisissez vos coordonnées",
+  "step2": "Saisissez le code",
+  "stepLocation": "Votre localisation",
+  "step3": "Indiquez votre profession",
+  "next": "Suivant",
+  "validate": "Valider",
+
+  "successmessage": "Félicitations !\nNous vous contacterons prochainement\npour valider votre compte",
+  "validation.required": "Ce champ est obligatoire",
+  "validation.firstName.min": "Le prénom doit contenir au moins 3 caractères",
+  "validation.lastName.min": "Le nom doit contenir au moins 3 caractères",
+  "validation.company.min": "Le nom de l'entreprise doit contenir au moins 2 caractères",
+  "validation.phone.invalid": "Format de numéro invalide",
+  "validation.phone.min": "Le numéro de téléphone doit contenir au moins {{minLength}} chiffres",
+  "professionnalCreateAccount": {
+    "stepTwo": {
+      "title": "Saisissez le code",
+      "subtitle": "Code envoyé au {{phoneNumber}}",
+      "incompleteCode": "Code incomplet",
+      "incompleteCodeMessage": "Entrez un code à 4 chiffres.",
+      "missingPhone": "Erreur",
+      "missingPhoneMessage": "Le numéro de téléphone est manquant.",
+      "incorrectCode": "Erreur",
+      "incorrectCodeMessage": "Code de vérification incorrect.",
+      "generalError": "Erreur",
+      "generalErrorMessage": "Une erreur est survenue."
+    },
+    "resendCode": "Renvoyer le code"
+  }
+}

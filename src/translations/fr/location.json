@@ -1,0 +1,17 @@
+{
+  "title": "Localisations",
+  "newLocation": "Nouvelle localisation",
+  "editLocation": "Modifier la localisation",
+  "chooseCity": "Choisir une ville",
+  "phone": "Téléphone",
+  "mainAddress": "Adresse principale",
+  "secondaryAddress": "Adresse secondaire",
+  "cancel": "Annuler",
+  "add": "Ajouter",
+  "edit": "Modifier",
+  "setPrimary": "Indiquer comme contact principal",
+  "loading": "Chargement...",
+  "error": "Erreur de chargement",
+  "invalidPhone": "Numéro de téléphone invalide",
+  "noPhone": "Aucun numéro de téléphone"
+}

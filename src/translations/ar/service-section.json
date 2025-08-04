@@ -1,0 +1,11 @@
+{
+  "title": "خدماتي",
+  "noServiceAvailable": "لا يوجد خدمة متاحة",
+  "subServiceCount": "{{count}} خدمات فرعية",
+  "noSubServiceAvailable": "لا توجد خدمات فرعية متاحة",
+  "urgent": "عاجل",
+  "expand": "توسيع",
+  "collapse": "طي",
+  "availableAtHome": "متاح في المنزل",
+  "selectYourSubservices": "يرجى اختيار خدماتك الفرعية"
+}

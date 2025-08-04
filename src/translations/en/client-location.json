@@ -1,0 +1,6 @@
+{
+  "question": "Are you in Tunis?",
+  "yesButton": "Yes, I am here",
+  "noButton": "No",
+  "locationError": "Location error, please try again."
+}

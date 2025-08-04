@@ -1,0 +1,23 @@
+{
+  "selectedTab": "Track which tab is selected",
+  "profileNotAvailable": "No profile data available",
+  "errorRetrievingId": "Error retrieving professional ID from AsyncStorage",
+  "whatsapp": "WhatsApp",
+  "messenger": "Messenger",
+  "call": "Call",
+  "careerNotAvailable": "Career not available",
+  "about": "About",
+  "services": "Services",
+  "reviews": "Reviews",
+  "noContentAvailable": "No content available",
+  "profile": "Profil",
+  "comingSoon": "Coming soon",
+  "noContent": "No content available",
+  "client": "Client",
+  "reportTitle": "Report this review",
+  "reportMessage": "Do you want to report this content?",
+  "cancel": "Cancel",
+  "report": "Report",
+  "partage": "Share profile"
+
+}

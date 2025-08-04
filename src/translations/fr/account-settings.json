@@ -1,0 +1,19 @@
+{
+  "title": "Paramètres du compte",
+  "profileImage": "Changer la photo de profil",
+  "savePhoto": "Enregistrer",
+  "saving": "Enregistrement...",
+  "menu": {
+    "account": "Mon compte",
+    "accountSub": "Profil utilisateur",
+    "company": "Entreprise",
+    "companySub": "Détails entreprise",
+    "services": "Services",
+    "servicesSub": "Services & spécialités",
+    "availability": "Disponibilité",
+    "availabilitySub": "Vos horaires",
+    "password": "Mot de passe",
+    "passwordSub": "Changer mot de passe",
+    "logout": "Déconnexion"
+  }
+}

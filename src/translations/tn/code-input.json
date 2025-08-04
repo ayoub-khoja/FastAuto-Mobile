@@ -1,0 +1,9 @@
+{
+  "title": "أكتب الكود",
+  "subtitle": "بعثنالك كود التأكيد\nعلى {{phoneNumber}}",
+  "invalidCode": "أكتب كود صحيح فيه 4 أرقام.",
+  "invalidVerification": "كود التأكيد غالط.",
+  "apiError": "صار غلط.",
+  "buttonDefault": "كمّل",
+  "buttonLoading": "قاعد نتأكد..."
+}

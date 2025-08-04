@@ -1,0 +1,10 @@
+{
+  "bad": "Bad",
+  "good": "Good",
+  "veryGood": "Very good",
+  "notRated": "Not rated",
+  "loading": "Loading reviews...",
+  "clientComment": "lient comment",
+  "noProfessionalId": "Professional ID not found.",
+  "noReviews": "No reviews yet"
+}

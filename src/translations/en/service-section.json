@@ -1,0 +1,11 @@
+{
+  "noServiceAvailable": "No service available",
+  "subServiceCount": "{{count}} Sub-Services",
+  "noSubServiceAvailable": "No sub-services available",
+  "urgent": "Urgent",
+  "expand": "Expand",
+  "collapse": "Collapse",
+  "availableAtHome": "Available at home",
+  "title": "My Services",
+  "selectYourSubservices": "Please select your sub-services"
+}

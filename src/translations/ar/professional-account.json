@@ -1,0 +1,23 @@
+{
+  "selectedTab": "تتبع التبويب المحدد",
+  "profileNotAvailable": "لا توجد بيانات للملف الشخصي",
+  "errorRetrievingId": "خطأ في استرجاع معرّف المحترف من AsyncStorage",
+  "whatsapp": "واتساب",
+  "messenger": "ماسنجر",
+  "call": "مكالمة",
+  "careerNotAvailable": "المهنة غير متوفرة",
+  "about": "حول",
+  "services": "الخدمات",
+  "reviews": "المراجعات",
+  "noContentAvailable": "لا يوجد محتوى متاح",
+  "profile": "الملف الشخصي",
+  "comingSoon": "قريباً",
+  "noContent": "لا يوجد محتوى متاح",
+  "client": "العميل",
+  "reportTitle": "الإبلاغ عن هذا التقييم",
+  "reportMessage": "هل ترغب في الإبلاغ عن هذا المحتوى؟",
+  "cancel": "إلغاء",
+  "report": "إبلاغ",
+      "partage": "مشاركة الملف الشخصي"
+
+}

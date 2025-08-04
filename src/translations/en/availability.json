@@ -1,0 +1,15 @@
+{
+  "title": "Availability",
+  "receiveRequests": "Receive Requests",
+  "description": "Control your availability for new requests.",
+  "normal": "Normal Case",
+  "normalDescription1": "Available to receive new requests.",
+  "normalDescription2": "Inbox open for normal requests.",
+  "urgent": "Urgent Case",
+  "urgentDescription1": "Available to handle urgent requests.",
+  "urgentDescription2": "Inbox open for urgent requests.",
+  "success": "Success",
+  "updated": "Your availability status has been updated.",
+  "error": "Error",
+  "errorDefault": "An error occurred."
+}

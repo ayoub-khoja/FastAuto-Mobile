@@ -1,0 +1,11 @@
+{
+  "title": "Biographie",
+  "subtitle": "Biographie",
+  "description": "Un aperçu de vos services offerts",
+  "label": "Bio",
+  "placeholder": "Entrez votre bio",
+  "empty": "Aucune biographie disponible.",
+  "edit": "Modifier",
+  "save": "Enregistrer",
+  "saving": "Enregistrement..."
+}

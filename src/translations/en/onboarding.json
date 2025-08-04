@@ -1,0 +1,13 @@
+ {
+  "title": "Trust Fast Auto!",
+  "phoneLabel": "Phone number",
+  "passwordLabel": "Password",
+  "passwordPlaceholder": "***",
+  "continueButton": "Continue",
+  "noAccountText": "Don't have an account?",
+  "signUpButton": "Sign up",
+  "emailError": "Email is required",
+  "invalidEmail": "Invalid email format",
+  "passwordError": "Password is required",
+  "passwordMinLength": "Password must be at least 6 characters"
+}

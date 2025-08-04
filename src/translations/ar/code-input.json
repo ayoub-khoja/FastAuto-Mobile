@@ -1,0 +1,9 @@
+{
+  "title": "أدخل الرمز",
+  "subtitle": "لقد أرسلنا لك رمز التحقق\nإلى {{phoneNumber}}",
+  "invalidCode": "يرجى إدخال رمز مكون من 4 أرقام.",
+  "invalidVerification": "رمز التحقق غير صحيح.",
+  "apiError": "حدث خطأ ما.",
+  "buttonDefault": "متابعة",
+  "buttonLoading": "جارٍ التحقق..."
+}

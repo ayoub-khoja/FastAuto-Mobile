@@ -1,0 +1,23 @@
+{
+  "selectedTab": "Suivi de l'onglet sélectionné",
+  "profileNotAvailable": "Aucune donnée de profil disponible",
+  "errorRetrievingId": "Erreur lors de la récupération de l'ID professionnel depuis AsyncStorage",
+  "whatsapp": "WhatsApp",
+  "messenger": "Messenger",
+  "call": "Appel",
+  "careerNotAvailable": "Carrière non disponible",
+  "about": "À propos",
+  "services": "Services",
+  "reviews": "Avis",
+  "noContentAvailable": "Aucun contenu disponible",
+  "profile": "Profile",
+  "comingSoon": "À venir",
+  "noContent": "Aucun contenu disponible",
+  "client": "Client",
+  "reportTitle": "Signaler cet avis",
+  "reportMessage": "Souhaitez-vous signaler ce contenu ?",
+  "cancel": "Annuler",
+  "report": "Signaler",
+    "partage": "Partager le profil"
+
+}

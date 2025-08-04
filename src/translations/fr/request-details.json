@@ -1,0 +1,12 @@
+{
+  "details": "Détails de la demande",
+  "noData": "Aucune donnée disponible",
+  "error": "Erreur lors du chargement des détails de la demande.",
+  "voiceNotes": "Notes vocales",
+  "photos": "Photos",
+  "demand": "Demande",
+  "requestedServices": "Services demandés",
+  "noDescription": "Aucune description disponible",
+  "noRequestText": "Aucun texte de demande disponible",
+  "missingRequestId": "L'ID de la demande est manquant"
+}

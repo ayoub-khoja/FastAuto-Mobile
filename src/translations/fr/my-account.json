@@ -1,0 +1,12 @@
+{
+  "title": "Paramètres du compte",
+  "changePhoto": "Changer la photo de profil",
+  "savePhoto": "Enregistrer la photo",
+  "saving": "Enregistrement...",
+  "firstName": "Prénom",
+  "lastName": "Nom",
+  "saveName": "Enregistrer",
+  "phone": "Numéro de téléphone",
+  "phoneUnset": "Non défini",
+  "loading": "Chargement..."
+}

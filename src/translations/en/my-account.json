@@ -1,0 +1,12 @@
+{
+  "title": "Account settings",
+  "changePhoto": "Change profile picture",
+  "savePhoto": "Save photo",
+  "saving": "Saving...",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "saveName": "Save",
+  "phone": "Phone number",
+  "phoneUnset": "Not set",
+  "loading": "Loading..."
+}

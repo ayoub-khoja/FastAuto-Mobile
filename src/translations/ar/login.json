@@ -1,0 +1,29 @@
+{
+  "trust_fast_auto": "ثق في فاست أوتو!",
+  "phone_label": "رقم الهاتف",
+  "password_label": "كلمة السر",
+  "continue_button": "استمرار",
+  "no_account_text": "لا تملك حساب؟",
+  "sign_up_button": "إنشاء حساب",
+  "invalid_credentials": "بيانات اعتماد غير صالحة",
+  "forgot_password": "نسيت كلمة السر؟",
+  "errorSubmission": "حدث خطأ أثناء الإرسال. يرجى المحاولة مرة أخرى.",
+  "placeholder": "أدخل رقم هاتفك",
+  "continue": "متابعة",
+
+  "trust_message": "ثق في فاست أوتو!",
+
+  "welcomeMessage": "مرحباً بك في Fast Auto!",
+  "introMessage": "دعنا نتعرف عليك",
+  "firstNameLabel": "الاسم",
+  "firstNamePlaceholder": "أدخل اسمك",
+  "lastNameLabel": "اللقب",
+  "lastNamePlaceholder": "أدخل لقبك",
+  "buttonLabel": "استمر",
+
+  "location.title": "هل أنت في تونس؟",
+  "location.yes": "نعم، أنا هنا",
+  "location.no": "لا",
+  "municipality.title": "اختر البلدية",
+  "header": "نحتاج إلى موقعك"
+}

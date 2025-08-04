@@ -1,0 +1,13 @@
+{
+  "filters": "Filtres",
+  "profession": "Profession",
+  "services": "Services",
+  "selectService": "Sélectionnez un service",
+  "subServices": "Sous-services",
+  "selectSubService": "Sélectionnez un sous-service",
+  "city": "Ville",
+  "selectCity": "Sélectionnez une ville",
+  "municipality": "Municipalité",
+  "selectMunicipality": "Sélectionnez une municipalité",
+  "apply": "Appliquer"
+}

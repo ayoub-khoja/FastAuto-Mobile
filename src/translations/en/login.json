@@ -1,0 +1,29 @@
+{
+  "trust_fast_auto": "Trust Fast Auto!",
+  "phone_label": "Phone number",
+  "password_label": "Password",
+  "continue_button": "Continue",
+  "no_account_text": "Don't have an account?",
+  "sign_up_button": "Sign up",
+  "invalid_credentials": "Invalid credentials",
+  "placeholder": "Enter your phone number",
+  "forgot_password": "Mot de passe oublié?",
+  "errorSubmission": "An error occurred during submission. Please try again.",
+  "trust_message": "Trust Fast Auto!",
+  "continue": "Continue",
+
+  "welcomeMessage": "Welcome to Fast Auto!",
+  "introMessage": "Let's get to know each other",
+  "firstNameLabel": "Last Name",
+  "firstNamePlaceholder": "Enter your Last Name",
+  "lastNameLabel": "First Name",
+  "lastNamePlaceholder": "Enter your First Name",
+  "buttonLabel": "Continue",
+  
+  "location.title": "Are you in Tunis?",
+  "location.yes": "Yes, I'm here",
+  "location.no": "No",
+  "municipality.title": "Choose a municipality",
+  "header": "We need your location"
+
+}

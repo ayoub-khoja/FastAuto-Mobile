@@ -1,0 +1,17 @@
+{
+  "title": "الأماكن",
+  "newLocation": "مكان جديد",
+  "editLocation": "بدّل المكان",
+  "chooseCity": "إختار مدينة",
+  "phone": "تليفون",
+  "mainAddress": "العنوان الأساسي",
+  "secondaryAddress": "عنوان ثاني",
+  "cancel": "إلغي",
+  "add": "زيد",
+  "edit": "بدّل",
+  "setPrimary": "اخليه العنوان الأساسي",
+  "loading": "قاعد يحمّل...",
+  "error": "غلط في التحميل",
+  "invalidPhone": "نمرة التليفون غالطة",
+  "noPhone": "ماكاش نمرة تليفون"
+}

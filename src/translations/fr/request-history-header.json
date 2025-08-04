@@ -1,0 +1,17 @@
+{
+  "myRequests": "My Requests",
+  "pendingRequests": "Pending",
+  "acceptedRequests": "Accepted",
+  "chooseChannel": "Choisissez votre canal de discussion",
+  "selectMethod": "Sélectionnez le moyen de communication qui vous convient :",
+  "phoneCall": "Appel téléphonique",
+  "phoneDescription": "Échange direct avec le Réparateur",
+  "whatsapp": "WhatsApp",
+  "whatsappDescription": "Contact rapide via WhatsApp",
+  "messenger": "Messenger",
+  "messengerDescription": "Échange direct avec le Réparateur",
+  "seeDetails": "Voir détails",
+  "process": "Traiter",
+  "servicesRequested": "Services Demandées",
+  "publishedOn": "Publié le"
+}

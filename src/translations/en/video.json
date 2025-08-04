@@ -1,0 +1,16 @@
+{
+  "title": "Presentation Video",
+  "description": "Add a video to better present your business.",
+  "success": "Success",
+  "saved": "Your video has been saved.",
+  "saving": "Saving...",
+  "edit": "Edit Video",
+  "delete": "Delete",
+  "deleteTitle": "Delete Video",
+  "deleteConfirm": "Are you sure you want to delete this video?",
+  "deleted": "Video successfully deleted.",
+  "cancel": "Cancel",
+  "noVideo": "No video selected.",
+  "ok": "OK",
+  "save": "Save"
+}

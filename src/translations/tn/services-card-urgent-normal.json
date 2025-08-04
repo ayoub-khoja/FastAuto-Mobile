@@ -1,0 +1,27 @@
+{
+  "urgent": {
+    "assistance_en_cas_d_accident6": "مساعدة في حالة الحادث",
+    "depannage_sur_place1": "تصليح في المكان",
+    "ouverture_de_porte4": "فتح البيبان",
+    "recharge_batterie3": "شحن البطارية",
+    "remorquage_de_vehicule2": "ونش الكرهبة",
+    "reparation_de_crevaison5": "تصليح الكسرة"
+  },
+  "normal": {
+    "centre_de_service_vehicule15": "مركز خدمة الكراهب",
+    "changement_de_pneu13": "تبديل الروّة",
+    "diagnostic_electronique12": "ديقنوستيك إلكتروني",
+    "emballage_de_siege_de_voiture19": "تغليف كراسي الكرهبة",
+    "lavage_automobile11": "غسيل كراهب",
+    "location_des_voitures20": "كراء كراهب",
+    "maintenance_periodique21": "صيانة دورية",
+    "peinture_automobile16": "صباغة كراهب",
+    "reparation_batterie9": "تصليح البطارية",
+    "reparation_carrosserie10": "تصليح الكاروسري",
+    "reparation_de_pare_brise18": "تصليح البار بريز",
+    "service_mecanique7": "سيرفيس ميكانيك",
+    "vidange8": "تبديل زيت",
+    "visite_technique14": "الفيزيت التقني",
+    "eclairage_auto17": "إضاءة كراهب"
+  }
+}

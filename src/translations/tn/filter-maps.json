@@ -1,0 +1,13 @@
+{
+  "filters": "فلاتر",
+  "profession": "المهنة",
+  "services": "السيرفيسات",
+  "selectService": "إختار سيرفيس",
+  "subServices": "سوس سيرفيسات",
+  "selectSubService": "إختار سوس سيرفيس",
+  "city": "المدينة",
+  "selectCity": "إختار مدينة",
+  "municipality": "البلدية",
+  "selectMunicipality": "إختار بلدية",
+  "apply": "طبّق"
+}

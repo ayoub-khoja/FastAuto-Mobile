@@ -1,0 +1,11 @@
+ {
+    "title": "مرحبًا بك في Fast Auto!",
+    "subtitle": "دعنا نتعرف عليك",
+    "firstName": "الاسم الأول",
+    "lastName": "اسم العائلة",
+    "phone": "رقم الهاتف",
+    "submit": "متابعة",
+    "successMessage": "تم إنشاء الحساب بنجاح ",
+    "errorMissing": "يرجى ملء جميع الحقول.",
+    "errorCreation": "حدث خطأ أثناء إنشاء الحساب."
+  }

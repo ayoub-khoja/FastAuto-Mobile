@@ -1,0 +1,17 @@
+{
+  "myRequests": "طلباتي",
+  "pendingRequests": "قيد الانتظار",
+  "acceptedRequests": "تم قبولها",
+  "chooseChannel": "اختر وسيلة التواصل الخاصة بك",
+  "selectMethod": "حدد طريقة الاتصال التي تناسبك:",
+  "phoneCall": "مكالمة هاتفية",
+  "phoneDescription": "تواصل مباشر مع المُصلح",
+  "whatsapp": "واتساب",
+  "whatsappDescription": "تواصل سريع عبر واتساب",
+  "messenger": "ماسنجر",
+  "messengerDescription": "تواصل مباشر مع المُصلح",
+  "seeDetails": "عرض التفاصيل",
+  "process": "معالجة",
+  "servicesRequested": "الخدمات المطلوبة",
+  "publishedOn": "نُشر في"
+}

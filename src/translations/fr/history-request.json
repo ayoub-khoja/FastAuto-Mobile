@@ -1,0 +1,11 @@
+{
+  "errorRemovingRequestId": "Échec de la suppression de l'ID de la demande.",
+  "noRequests": "Aucune requête disponible.",
+  "confirmDelete": "Confirmer la suppression",
+  "confirmDeleteMessage": "Êtes-vous sûr de vouloir supprimer cette requête ?",
+  "delete": "Supprimer",
+  "cancel": "Annuler",
+  "deleteError": "Échec de la suppression de la requête.",
+  "bio": "Bio",
+  "noBioAvailable": "Aucune bio disponible"
+}

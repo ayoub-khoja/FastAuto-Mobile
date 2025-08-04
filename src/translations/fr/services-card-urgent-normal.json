@@ -1,0 +1,27 @@
+{
+  "urgent": {
+    "assistance_en_cas_d_accident6": "Assistance en cas d'accident",
+    "depannage_sur_place1": "Dépannage sur place",
+    "ouverture_de_porte4": "Ouverture de porte",
+    "recharge_batterie3": "Recharge Batterie",
+    "remorquage_de_vehicule2": "Remorquage de véhicule",
+    "reparation_de_crevaison5": "Réparation de crevaison"
+  },
+  "normal": {
+    "centre_de_service_vehicule15": "Centre de Service Véhicule",
+    "changement_de_pneu13": "Changement de pneu",
+    "diagnostic_electronique12": "Diagnostic Électronique",
+    "emballage_de_siege_de_voiture19": "Emballage de siège de voiture",
+    "lavage_automobile11": "Lavage automobile",
+    "location_des_voitures20": "Location des voitures",
+    "maintenance_periodique21": "Maintenance périodique",
+    "peinture_automobile16": "Peinture Automobile",
+    "reparation_batterie9": "Réparation Batterie",
+    "reparation_carrosserie10": "Réparation Carrosserie",
+    "reparation_de_pare_brise18": "Réparation de pare-brise",
+    "service_mecanique7": "Service Mécanique",
+    "vidange8": "Vidange",
+    "visite_technique14": "Visite Technique",
+    "eclairage_auto17": "Éclairage Auto"
+  }
+}

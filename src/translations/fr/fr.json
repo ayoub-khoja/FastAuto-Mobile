@@ -1,0 +1,52 @@
+{
+  "onboarding": {
+    "title": "Faites confiance à Fast Auto !",
+    "phoneLabel": "Numéro de téléphone",
+    "passwordLabel": "Mot de passe",
+    "passwordPlaceholder": "***",
+    "continueButton": "Continuer",
+    "noAccountText": "Vous n'avez pas de compte ?",
+    "signUpButton": "S'inscrire",
+    "emailError": "L'email est requis",
+    "invalidEmail": "Format d'email invalide",
+    "passwordError": "Le mot de passe est requis",
+    "passwordMinLength": "Le mot de passe doit comporter au moins 6 caractères"
+  },
+
+  "buttons": {
+    "next": "Suivant",
+    "validate": "Valider"
+  },
+  "welcome": "Bienvenue sur le site de l'application obytes",
+  "errorStepOneData": "Erreur lors de l'envoi des données de l'étape 1. Veuillez réessayer.",
+
+  "trust_fast_auto": "Faites confiance à Fast Auto !",
+  "phone_label": "Numéro de téléphone",
+  "password_label": "Mot de passe",
+  "continue_button": "Continuer",
+  "no_account_text": "Vous n'avez pas de compte ?",
+  "sign_up_button": "S'inscrire",
+  "invalid_credentials": "Identifiants invalides",
+  "forgot_password": "Mot de passe oublié ?",
+  "errorSubmission": "Une erreur est survenue lors de la soumission. Veuillez réessayer.",
+  "locationPage": {
+    "question": "Êtes-vous à Tunis ?",
+    "yesButton": "Oui, je suis ici",
+    "noButton": "Non"
+  },
+  "common": {
+    "backButton": "Retour",
+    "ok": "OK",
+    "cancel": "Annuler",
+    "searchPlaceholder": "Rechercher",
+    "loading": "Chargement...",
+    "noResults": "Aucune ville trouvée"
+  },
+
+  "locationPage2": {
+    "title": "Choisissez votre emplacement",
+    "searchPlaceholder": "Rechercher",
+    "loading": "Chargement...",
+    "noResults": "Aucune ville trouvée"
+  }
+}

@@ -1,0 +1,43 @@
+{
+  "onboarding": {
+    "title": "Trust Fast Auto!",
+    "phoneLabel": "Phone number",
+    "passwordLabel": "Password",
+    "passwordPlaceholder": "***",
+    "continueButton": "Continue",
+    "noAccountText": "Don't have an account?",
+    "signUpButton": "Sign up",
+    "emailError": "Email is required",
+    "invalidEmail": "Invalid email format",
+    "passwordError": "Password is required",
+    "passwordMinLength": "Password must be at least 6 characters"
+  },
+
+  "buttons": {
+    "next": "Next",
+    "validate": "Validate"
+  },
+  "welcome": "Welcome to obytes app site",
+  "errorStepOneData": "Error while sending Step 1 data. Please try again.",
+
+  "locationPage": {
+    "question": "Are you in Tunis?",
+    "yesButton": "Yes, I am here",
+    "noButton": "No"
+  },
+  "common": {
+    "backButton": "Back",
+    "ok": "OK",
+    "cancel": "Cancel",
+    "searchPlaceholder": "Search",
+    "loading": "Loading...",
+    "noResults": "No cities found"
+  },
+
+  "locationPage2": {
+    "title": "Choose your location",
+    "searchPlaceholder": "Search",
+    "loading": "Loading...",
+    "noResults": "No cities found"
+  }
+}

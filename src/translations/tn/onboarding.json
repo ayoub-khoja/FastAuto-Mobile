@@ -1,0 +1,13 @@
+{
+  "title": "إتّكلو على فاست أوطو !",
+  "phoneLabel": "نمرة التليفون",
+  "passwordLabel": "كلمة السر",
+  "passwordPlaceholder": "***",
+  "continueButton": "كمّل",
+  "noAccountText": "ماعندكش كومبت ؟",
+  "signUpButton": "سجّل",
+  "emailError": "الإيميل لازم",
+  "invalidEmail": "صيغة الإيميل غالطة",
+  "passwordError": "كلمة السر لازمة",
+  "passwordMinLength": "كلمة السر لازم فيها على الأقل 6 حروف"
+}

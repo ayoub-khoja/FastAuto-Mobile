@@ -1,0 +1,28 @@
+{
+  "trust_fast_auto": "إتّكلو على فاست أوطو !",
+  "phone_label": "نمرة التليفون",
+  "password_label": "كلمة السر",
+  "continue_button": "كمّل",
+  "no_account_text": "ماعندكش كومبت ؟",
+  "sign_up_button": "سجّل",
+  "invalid_credentials": "المعلومات غالطة",
+  "placeholder": "أكتب نمرتك",
+  "forgot_password": "نسيت كلمة السر ؟",
+  "errorSubmission": "صار غلط وقت الإرسال. عاود جرّب.",
+  "trust_message": "إتّكلو على فاست أوطو !",
+  "continue": "كمّل",
+
+  "welcomeMessage": "مرحبا بيك في فاست أوطو !",
+  "introMessage": "خلّينا نتعارفو",
+  "firstNameLabel": "الإسم",
+  "firstNamePlaceholder": "أكتب إسمك",
+  "lastNameLabel": "اللقب",
+  "lastNamePlaceholder": "أكتب لقبك",
+  "buttonLabel": "كمّل",
+
+  "location.title": "إنتي في تونس ؟",
+  "location.yes": "إي، أنا هنا",
+  "location.no": "لا",
+  "municipality.title": "إختار البلدية",
+  "header": "نحتاجو نعرفو فين إنتي"
+}

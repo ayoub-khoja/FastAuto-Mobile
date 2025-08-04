@@ -1,0 +1,21 @@
+{
+  "reportProfessional": "Signaler le professionnel",
+  "needHelp": "Nous avons besoin de votre aide ! Veuillez sélectionner le motif pour lequel vous signalez ce professionnel :",
+
+  "inappropriateBehavior": "Comportement inapproprié",
+  "significantDelay": "Retard important",
+  "incompleteService": "Service incomplet ou insuffisant",
+  "poorCommunication": "Mauvaise communication",
+  "lastMinuteAbsence": "Absence ou annulation de dernière minute",
+  "other": "Autre",
+
+  "pleaseSpecify": "Veuillez spécifier",
+  "ignore": "Ignorer",
+  "confirm": "Confirmer",
+  "reportClient": "Signaler le client",
+  "needHelpClient": "Nous avons besoin de votre aide ! Veuillez sélectionner le motif pour lequel vous signalez ce client :",
+  "success": "Succès",
+  "reportSent": "Votre signalement a été envoyé avec succès.",
+  "reportClientReview": "Signaler un avis client",
+  "needHelpClientReview": "Nous avons besoin de votre aide ! Veuillez sélectionner la raison pour laquelle vous signalez cet avis client :"
+}

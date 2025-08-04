@@ -1,0 +1,22 @@
+{
+  "selectedTab": "تتبع التاب المختار",
+  "profileNotAvailable": "ماكاش معطيات البروفيل",
+  "errorRetrievingId": "غلط وقت جلب رقم البروفيشونال من الذاكرة",
+  "whatsapp": "واتساب",
+  "messenger": "ماسنجر",
+  "call": "مكالمة",
+  "careerNotAvailable": "المهنة مش متاحة",
+  "about": "على",
+  "services": "السيرفيسات",
+  "reviews": "الآراء",
+  "noContentAvailable": "ماكاش محتوى متاح",
+  "profile": "البروفيل",
+  "comingSoon": "قريبا",
+  "noContent": "ماكاش محتوى متاح",
+  "client": "كليان",
+  "reportTitle": "بلّغ على الرأي هذا",
+  "reportMessage": "تحب تبلّغ على المحتوى هذا ؟",
+  "cancel": "إلغي",
+  "report": "بلّغ",
+  "partage": "شارك البروفيل"
+}

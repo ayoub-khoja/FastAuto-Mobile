@@ -1,0 +1,11 @@
+ {
+  "bad": "Mauvais",
+  "good": "Bon",
+  "veryGood": "Très bon",
+  "notRated": "Non noté",
+  "loading": "Chargement des avis...",
+  "clientComment": "Commentaire client",
+  "noProfessionalId": "ID professionnel introuvable.",
+  "noReviews": "Aucun avis pour l’instant"
+
+}

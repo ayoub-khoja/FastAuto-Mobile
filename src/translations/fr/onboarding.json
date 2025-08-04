@@ -1,0 +1,13 @@
+ {
+  "title": "Faites confiance à Fast Auto !",
+  "phoneLabel": "Numéro de téléphone",
+  "passwordLabel": "Mot de passe",
+  "passwordPlaceholder": "***",
+  "continueButton": "Continuer",
+  "noAccountText": "Vous n'avez pas de compte ?",
+  "signUpButton": "S'inscrire",
+  "emailError": "L'email est requis",
+  "invalidEmail": "Format d'email invalide",
+  "passwordError": "Le mot de passe est requis",
+  "passwordMinLength": "Le mot de passe doit contenir au moins 6 caractères"
+}

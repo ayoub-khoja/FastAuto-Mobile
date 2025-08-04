@@ -1,0 +1,11 @@
+{
+  "noServiceAvailable": "ماكاش سيرفيس متاح",
+  "subServiceCount": "{{count}} سوس سيرفيسات",
+  "noSubServiceAvailable": "ماكاش سوس سيرفيس متاح",
+  "urgent": "عاجل",
+  "expand": "وسّع",
+  "collapse": "اطوي",
+  "availableAtHome": "متاح في الدار",
+  "title": "السيرفيسات متاعي",
+  "selectYourSubservices": "إختار السوس سيرفيسات متوعك"
+}

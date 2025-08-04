@@ -1,0 +1,21 @@
+{
+  "reportProfessional": "الإبلاغ عن المحترف",
+  "needHelp": "نحتاج إلى مساعدتك! يرجى تحديد السبب الذي من أجله تقوم بالإبلاغ عن هذا المحترف:",
+
+  "inappropriateBehavior": "سلوك غير لائق",
+  "significantDelay": "تأخير كبير",
+  "incompleteService": "خدمة غير مكتملة أو غير كافية",
+  "poorCommunication": "اتصال سيء",
+  "lastMinuteAbsence": "غياب أو إلغاء في اللحظة الأخيرة",
+  "other": "أخرى",
+
+  "pleaseSpecify": "يرجى التحديد",
+  "ignore": "تجاهل",
+  "confirm": "تأكيد",
+  "reportClient": "الإبلاغ عن العميل",
+  "needHelpClient": "نحتاج إلى مساعدتك! يرجى تحديد السبب الذي من أجله تقوم بالإبلاغ عن هذا العميل:",
+  "success": "نجاح",
+  "reportSent": "تم إرسال البلاغ بنجاح.",
+  "reportClientReview": "الإبلاغ عن تقييم العميل",
+  "needHelpClientReview": "نحن بحاجة إلى مساعدتك! يرجى تحديد سبب الإبلاغ عن هذا التقييم:"
+}

@@ -1,0 +1,48 @@
+{
+  "welcome.message": "مرحبا بيك في\nFast-auto",
+  "find.tow.truck": "قلب على شافط! تلقى\nالمهنيين وقت الطوارئ متاع الكرهبة",
+  "are.you.client.or.repairer": "انتي حرفي ولا حريف؟",
+  "stepOneForm.lastName": "اللقب",
+  "stepOneForm.firstName": "الاسم",
+  "stepOneForm.phoneNumber": "نمرة التليفون",
+  "stepOneForm.address": "عنوان الشركة",
+  "stepOneForm.company": "اسم الشركة",
+  "stepOneForm.placeholder.lastName": "لقبك",
+  "stepOneForm.placeholder.firstName": "اسمك",
+  "stepOneForm.placeholder.phoneNumber": "نمرة تليفونك",
+  "stepOneForm.placeholder.address": "عنوان الشركة",
+  "stepOneForm.placeholder.company": "اسم الشركة",
+  "professionQuestion": "شنوة خدمتك؟",
+  "stepOneForm.placeholder.specialty": "زيد تخصص يوري مهاراتك",
+  "stepOneForm.placeholder.skills": "المهارات المهنية",
+  "resendCode": "عاود بعت الكود",
+  "step1": "عبي معطياتك",
+  "step2": "دخل الكود",
+  "stepLocation": "وينك موجود؟",
+  "step3": "اختار خدمتك",
+  "next": "التالي",
+  "validate": "ثبت",
+  "successmessage": "مبروك!\nبش نتصلو بيك قريب\nباش نفعّلو حسابك",
+  "validation.required": "الخانة هذي ضرورية",
+  "validation.firstName.min": "الاسم لازم فيه على الأقل 3 حروف",
+  "validation.lastName.min": "اللقب لازم فيه على الأقل 3 حروف",
+  "validation.company.min": "اسم الشركة لازم فيه على الأقل 2 حروف",
+  "validation.phone.invalid": "النمرة هاذي موش صحيحة",
+  "validation.phone.min": "النمرة لازم تكون فيها على الأقل {{minLength}} أرقام",
+
+  "professionnalCreateAccount": {
+    "stepTwo": {
+      "title": "دخل الكود",
+      "subtitle": "بعتنالِك الكود على {{phoneNumber}}",
+      "incompleteCode": "الكود ناقص",
+      "incompleteCodeMessage": "دخل كود فيه 4 أرقام.",
+      "missingPhone": "غلط",
+      "missingPhoneMessage": "نمرة التليفون مفقودة.",
+      "incorrectCode": "غلط",
+      "incorrectCodeMessage": "الكود إلي دخلتو غالط.",
+      "generalError": "غلط",
+      "generalErrorMessage": "صارت غلطة، حاول مرة أخرى."
+    },
+    "resendCode": "عاود بعت الكود"
+  }
+}

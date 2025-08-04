@@ -1,0 +1,15 @@
+{
+  "title": "التواجد",
+  "receiveRequests": "استقبل طلبات",
+  "description": "تحكم في التواجد متاعك للطلبات الجديدة.",
+  "normal": "حالة عادية",
+  "normalDescription1": "متاح باش تستقبل طلبات جديدة.",
+  "normalDescription2": "صندوق الرسائل مفتوح للطلبات العادية.",
+  "urgent": "حالة عاجلة",
+  "urgentDescription1": "متاح باش تتعامل مع الطلبات العاجلة.",
+  "urgentDescription2": "صندوق الرسائل مفتوح للطوارئ.",
+  "success": "نجح",
+  "updated": "حالة التواجد متاعك تحدثت.",
+  "error": "غلط",
+  "errorDefault": "صار غلط."
+}

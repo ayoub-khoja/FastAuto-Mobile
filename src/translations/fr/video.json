@@ -1,0 +1,16 @@
+{
+  "title": "Vidéo de Présentation",
+  "description": "Ajoutez une vidéo pour mieux présenter votre entreprise.",
+  "success": "Succès",
+  "saved": "Votre vidéo a été sauvegardée.",
+  "saving": "Sauvegarde...",
+  "edit": "Modifier la vidéo",
+  "delete": "Supprimer",
+  "deleteTitle": "Supprimer la vidéo",
+  "deleteConfirm": "Êtes-vous sûr de vouloir supprimer cette vidéo ?",
+  "deleted": "Vidéo supprimée avec succès.",
+  "cancel": "Annuler",
+  "noVideo": "Aucune vidéo sélectionnée.",
+  "ok": "OK",
+  "save": "Enregistrer"
+}

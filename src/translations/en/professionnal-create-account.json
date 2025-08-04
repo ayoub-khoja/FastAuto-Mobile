@@ -1,0 +1,45 @@
+{
+  "welcome.message": "Welcome to\nFast-auto",
+  "find.tow.truck": "Find a Tow Truck! Find\nprofessionals for your car emergencies",
+  "are.you.client.or.repairer": "Are you a customer or a repairer?",
+
+  "stepOneForm.lastName": "Last Name",
+  "stepOneForm.firstName": "First Name",
+  "stepOneForm.phoneNumber": "Phone Number",
+  "stepOneForm.address": "Your Company Address",
+  "stepOneForm.company": "Your Company Name",
+  "stepOneForm.placeholder.lastName": "Your last name",
+  "stepOneForm.placeholder.firstName": "Your first name",
+  "stepOneForm.placeholder.phoneNumber": "Your phone number",
+  "stepOneForm.placeholder.address": "Company address",
+  "stepOneForm.placeholder.company": "Company name",
+
+  "professionQuestion": "What is your profession?",
+  "stepOneForm.placeholder.specialty": "Add a specialty that reflects your skills",
+  "stepOneForm.placeholder.skills": "professional skills",
+
+  "resendCode": "Resend the code",
+  "step1": "Enter your information",
+  "step2": "Enter the code",
+  "stepLocation": "Your location",
+  "step3": "Select your profession",
+  "next": "Next",
+  "validate": "Validate",
+
+  "successmessage": "Congratulations!\nWe will contact you soon\nto validate your account",
+  "professionnalCreateAccount": {
+    "stepTwo": {
+      "title": "Enter the code to verify your phone",
+      "subtitle": "Enter the code sent to {{phoneNumber}}",
+      "incompleteCode": "Incomplete code",
+      "incompleteCodeMessage": "Please enter 4 digits",
+      "missingPhone": "Missing phone number",
+      "missingPhoneMessage": "Please enter a valid phone number",
+      "incorrectCode": "Incorrect code",
+      "incorrectCodeMessage": "The code is incorrect. Please try again.",
+      "generalError": "Error",
+      "generalErrorMessage": "Something went wrong. Please try again later."
+    },
+    "resendCode": "Resend the code"
+  }
+}

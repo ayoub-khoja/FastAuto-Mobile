@@ -1,0 +1,19 @@
+{
+  "title": "إعدادات الكومبت",
+  "profileImage": "بدّل تصويرة البروفيل",
+  "savePhoto": "سجّل",
+  "saving": "قاعدين نسجّلو...",
+  "menu": {
+    "account": "الكومبت متاعي",
+    "accountSub": "بروفيل المستخدم",
+    "company": "الشركة",
+    "companySub": "تفاصيل الشركة",
+    "services": "السيرفيسات",
+    "servicesSub": "سيرفيسات و اختصاصات",
+    "availability": "التواجد",
+    "availabilitySub": "الأوقات متاعك",
+    "password": "كلمة السر",
+    "passwordSub": "بدّل كلمة السر",
+    "logout": "خروج"
+  }
+}

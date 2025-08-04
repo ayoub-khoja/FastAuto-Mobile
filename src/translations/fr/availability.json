@@ -1,0 +1,15 @@
+{
+  "title": "Disponibilité",
+  "receiveRequests": "Recevoir des demandes",
+  "description": "Contrôlez votre disponibilité pour de nouvelles demandes.",
+  "normal": "Cas normal",
+  "normalDescription1": "Disponible pour recevoir de nouvelles demandes.",
+  "normalDescription2": "Boîte de réception ouverte pour les demandes normales.",
+  "urgent": "Cas urgent",
+  "urgentDescription1": "Disponible pour gérer des demandes urgentes.",
+  "urgentDescription2": "Boîte de réception ouverte pour les urgences.",
+  "success": "Succès",
+  "updated": "Votre statut de disponibilité a été mis à jour.",
+  "error": "Erreur",
+  "errorDefault": "Une erreur est survenue."
+}

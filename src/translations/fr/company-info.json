@@ -1,0 +1,15 @@
+{
+  "title": "Paramètres de l'entreprise",
+  "changePhoto": "Changer la photo de profil",
+  "savePhoto": "Enregistrer la photo",
+  "saving": "Enregistrement...",
+  "fields": {
+    "company": "Nom d'entreprise",
+    "profession": "Profession",
+    "location": "Localisation",
+    "bio": "Bio",
+    "video": "Présentation vidéo",
+    "whatsapp": "Lien WhatsApp",
+    "messenger": "Lien Messenger"
+  }
+}

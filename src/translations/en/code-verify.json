@@ -1,0 +1,11 @@
+{
+  "title": "Enter verification code",
+  "subtitle": "We sent a code to {{phone}}.",
+  "button": "Verify & save",
+  "error": "Error",
+  "invalidCode": "Please enter a valid 4-digit code.",
+  "success": "Success",
+  "saved": "Phone number updated successfully.",
+  "wrongCode": "Incorrect verification code.",
+  "defaultError": "An error occurred."
+}

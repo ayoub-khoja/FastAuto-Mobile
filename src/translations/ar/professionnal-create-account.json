@@ -1,0 +1,43 @@
+{
+  "successmessage": "تهانينا!\nسنتصل بك قريبًا\nلتفعيل حسابك",
+  "welcome.message": "مرحبًا بكم في\nFast-auto",
+  "find.tow.truck": "ابحث عن سائق سحب! ابحث عن\nالمحترفين لحالات الطوارئ السيارات",
+  "are.you.client.or.repairer": "هل أنت عميل أم فني إصلاح؟",
+  "stepOneForm.lastName": "الاسم الأخير",
+  "stepOneForm.firstName": "الاسم الأول",
+  "stepOneForm.phoneNumber": "رقم الهاتف",
+  "stepOneForm.address": "عنوان شركتك",
+  "stepOneForm.company": "اسم شركتك",
+  "stepOneForm.placeholder.lastName": "اسمك الأخير",
+  "stepOneForm.placeholder.firstName": "اسمك الأول",
+  "stepOneForm.placeholder.phoneNumber": "رقم هاتفك",
+  "stepOneForm.placeholder.address": "عنوان الشركة",
+  "stepOneForm.placeholder.company": "اسم الشركة",
+
+  "professionQuestion": "ما هي مهنتك؟",
+  "stepOneForm.placeholder.specialty": "أضف تخصصًا يعكس مهاراتك",
+  "stepOneForm.placeholder.skills": "المهارات المهنية",
+
+  "resendCode": "إعادة إرسال الرمز",
+  "step1": "أدخل معلوماتك",
+  "step2": "أدخل الرمز",
+  "stepLocation": "موقعك",
+  "step3": "اختر مهنتك",
+  "next": "التالي",
+  "validate": "تحقق",
+  "professionnalCreateAccount": {
+    "stepTwo": {
+      "title": "أدخل الرمز للتحقق من رقم الهاتف",
+      "subtitle": "لقد أرسلنا لك رمز التحقق إلى {{phoneNumber}}",
+      "incompleteCode": "رمز غير مكتمل",
+      "incompleteCodeMessage": "يرجى إدخال رمز مكون من 4 أرقام",
+      "missingPhone": "رقم الهاتف مفقود",
+      "missingPhoneMessage": "يرجى إدخال رقم هاتف صالح",
+      "incorrectCode": "رمز غير صحيح",
+      "incorrectCodeMessage": "الرمز الذي أدخلته غير صحيح. حاول مرة أخرى.",
+      "generalError": "حدث خطأ",
+      "generalErrorMessage": "حدث خطأ ما. حاول مرة أخرى لاحقًا."
+    },
+    "resendCode": "إعادة إرسال الرمز"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "reportProfessional": "Report the Professional",
+  "needHelp": "We need your help! Please select the reason why you are reporting this professional:",
+
+  "inappropriateBehavior": "Inappropriate behavior",
+  "significantDelay": "Significant delay",
+  "incompleteService": "Incomplete or insufficient service",
+  "poorCommunication": "Poor communication",
+  "lastMinuteAbsence": "Last-minute absence or cancellation",
+  "other": "Other",
+
+  "pleaseSpecify": "Please specify",
+  "ignore": "Ignore",
+  "confirm": "Confirm",
+  "reportClient": "Report the client",
+  "needHelpClient": "We need your help! Please select the reason why you are reporting this client:",
+  "success": "Success",
+  "reportSent": "Your report has been successfully submitted.",
+  "reportClientReview": "Report the Client Review",
+  "needHelpClientReview": "We need your help! Please select the reason why you are reporting this client review:"
+}

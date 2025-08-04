@@ -1,0 +1,11 @@
+ {
+  "title": "Welcome to Fast Auto!",
+  "subtitle": "Let's get to know you",
+  "firstName": "First name",
+  "lastName": "Last name",
+  "phone": "Phone number",
+  "submit": "Continue",
+  "successMessage": "Client successfully created",
+  "errorMissing": "Please fill in all fields.",
+  "errorCreation": "An error occurred while creating the client."
+}

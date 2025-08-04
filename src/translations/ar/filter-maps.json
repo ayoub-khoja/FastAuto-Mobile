@@ -1,0 +1,13 @@
+{
+  "filters": "تصفية",
+  "profession": "المهنة",
+  "services": "الخدمات",
+  "selectService": "اختر خدمة",
+  "subServices": "الخدمات الفرعية",
+  "selectSubService": "اختر خدمة فرعية",
+  "city": "المدينة",
+  "selectCity": "اختر المدينة",
+  "municipality": "البلدية",
+  "selectMunicipality": "اختر البلدية",
+  "apply": "تطبيق"
+}

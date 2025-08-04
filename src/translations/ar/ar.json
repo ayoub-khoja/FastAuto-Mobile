@@ -1,0 +1,57 @@
+{
+  "buttons": {
+    "next": "التالي",
+    "validate": "تحقق"
+  },
+  "errorStepOneData": "خطأ أثناء إرسال بيانات الخطوة 1. يرجى المحاولة مرة أخرى.",
+  "locationPage": {
+    "question": "هل أنت في تونس؟",
+    "yesButton": "نعم، أنا هنا",
+    "noButton": "لا"
+  },
+  "common": {
+    "backButton": "رجوع",
+    "ok": "موافق",
+    "cancel": "إلغاء",
+    "searchPlaceholder": "ابحث",
+    "loading": "جارٍ التحميل...",
+    "noResults": "لم يتم العثور على مدن"
+  },
+  "locationPage2": {
+    "title": "اختر موقعك",
+    "searchPlaceholder": "ابحث",
+    "loading": "جارٍ التحميل...",
+    "noResults": "لم يتم العثور على مدن"
+  },
+  "client-settings": {
+    "accountSettings": "إعدادات الحساب",
+    "changeProfilePhoto": "تغيير صورة الملف الشخصي",
+    "savePhoto": "حفظ الصورة",
+    "usernamePlaceholder": "اسم المستخدم",
+    "save": "حفظ",
+    "phoneNumber": "رقم الهاتف",
+    "notSet": "غير محدد",
+    "location": "الموقع",
+    "changePassword": "تغيير كلمة المرور",
+    "chooseYourLocation": "اختر موقعك",
+    "searchPlaceholder": "ابحث عن مدينة أو دولة",
+    "loadingCities": "جاري تحميل المدن...",
+    "currentPassword": "كلمة المرور الحالية",
+    "newPassword": "كلمة المرور الجديدة",
+    "confirmNewPassword": "تأكيد كلمة المرور الجديدة",
+    "passwordPlaceholder": "********",
+    "enterPassword": "أدخل كلمة المرور",
+    "confirmPasswordPlaceholder": "تأكيد كلمة المرور",
+    "charactersRequirement": "8 أحرف (بحد أقصى 12)",
+    "lettersNumbersRequirement": "حرف واحد ورقم واحد",
+    "specialCharRequirement": "رمز خاص واحد (# ؟ ! $ & @)",
+    "continue": "متابعة",
+    "addPhoneNumber": "إضافة رقم هاتف",
+    "verificationSent": "تم إرسال رمز التحقق إلى هذا الرقم",
+    "add": "إضافة"
+  },
+
+  "createclientaccount": {
+    "trust_message": "ثق في فاست أوتو!"
+  }
+}

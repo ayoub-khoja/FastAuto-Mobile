@@ -1,0 +1,19 @@
+{
+  "title": "إعدادات الحساب",
+  "profileImage": "تغيير صورة الملف الشخصي",
+  "savePhoto": "حفظ الصورة",
+  "saving": "جاري الحفظ...",
+  "menu": {
+    "account": "حسابي",
+    "accountSub": "ملف المستخدم",
+    "company": "الشركة",
+    "companySub": "تفاصيل الشركة",
+    "services": "الخدمات",
+    "servicesSub": "الخدمات والتخصصات",
+    "availability": "التوافر",
+    "availabilitySub": "ساعات العمل",
+    "password": "كلمة المرور",
+    "passwordSub": "تغيير كلمة المرور",
+    "logout": "تسجيل الخروج"
+  }
+}
